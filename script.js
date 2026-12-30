@@ -48,14 +48,14 @@ let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
+  salutation: "My dearest, Melo.",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Another year is closing, and when I look back on it, I find your name in so many of the good parts. Thank you for the advice, the company, and the silly jokes that arrived just when I needed them. Thank you for being honest with me, and for being patient while I was still figuring things out.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "In 2027, may life surprise you in the loveliest ways. May your worries shrink, your confidence grow, and your plans slowly fall into place. May you find joy in simple things, like good food, a sunny morning, a favorite song, or a long talk with someone who understands you.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "Wherever 2027 takes us, may it not take us too far apart. May we keep growing, keep learning to understand each other, and keep finding our way back after every busy season. I wish for many more New Years with you in them. Happy New Year!",
+  signature: "J.",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
